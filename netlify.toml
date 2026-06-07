@@ -1,0 +1,10 @@
+# Netlify configuration for TechMemory
+[build]
+  # Publish the repository root (site entry is index.html)
+  publish = "."
+  functions = "netlify/functions"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
